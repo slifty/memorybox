@@ -21,7 +21,7 @@ jobs:
         with:
           node-version-file: .node-version
       - name: Lint GitHub Action workflows
-        uses: raven-actions/actionlint@v2.2.0
+        uses: raven-actions/actionlint@v2.3.0
 
   commitlint:
     # Dependabot's messages cannot pass these rules: its descriptions are
